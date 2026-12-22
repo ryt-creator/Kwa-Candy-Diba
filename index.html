@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en-ZA" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Kwa Candy Diba (KCD) | Streetwear &amp; Candy Store in Chiawelo, Soweto</title>
+  <meta name="description" content="Original Soweto streetwear, custom matric jackets and KCD candies. 1812 Shikundi Street, Chiawelo Ext 2. Order on WhatsApp.">
+  <meta name="theme-color" content="#ff2e93">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Nunito:wght@500;700;900&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      theme: { extend: {
+        colors: { ink: '#111827', blush: '#fff5f8', candy: '#ff2e93', sky2: '#0ea5e9', sun: '#facc15', mint: '#10b981' },
+        fontFamily: {
+          display: ['"Bagel Fat One"', 'system-ui', 'sans-serif'],
+          sans: ['Nunito', 'system-ui', 'sans-serif']
+        }
+      } }
+    };
+  </script>
+  <style>
+    section[id] { scroll-margin-top: 1rem; }
+    a:focus-visible, button:focus-visible { outline: 3px solid #111827; outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto !important; } }
+  </style>
+</head>
+<body class="bg-white text-ink font-sans font-medium antialiased">
+
+  <!-- Top bar -->
+  <div class="bg-candy text-ink text-center text-sm font-black px-4 py-2.5">
+    📍 1812 Shikundi St, Chiawelo Ext 2, Soweto | Walk-Ins &amp; Nationwide Courier Available
+  </div>
+
+  <main>
+    <!-- Hero -->
+    <header class="bg-gradient-to-br from-pink-200 via-blush to-sky-200 px-5 py-16 md:py-24 text-center">
+      <h1 class="font-display text-[clamp(3.5rem,17vw,8rem)] leading-[0.95]">Kwa Candy Diba</h1>
+      <p class="text-xl md:text-2xl font-bold max-w-xl mx-auto mt-5">Original Soweto Streetwear, Custom Matric Jackets &amp; Viral KCD Candies</p>
+      <div class="flex flex-col sm:flex-row justify-center gap-3 mt-8">
+        <a href="#catalog" class="bg-ink text-white text-lg font-black rounded-full px-8 py-4">Shop KCD Wear</a>
+        <a href="https://wa.me/27694502594" target="_blank" rel="noopener" class="bg-mint text-ink text-lg font-black rounded-full px-8 py-4">Order on WhatsApp</a>
+      </div>
+      <nav class="flex justify-center gap-6 mt-6 font-black underline underline-offset-4">
+        <a href="#how" class="py-2">How to order</a>
+        <a href="#contact" class="py-2">Find the store</a>
+      </nav>
+    </header>
+
+    <!-- Catalog -->
+    <section id="catalog" class="bg-blush px-4 py-14">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="font-display text-4xl md:text-5xl text-center">Pick your drip &amp; sweets</h2>
+        <div id="tabs" class="flex flex-wrap justify-center gap-2 mt-6" role="group" aria-label="Filter products"></div>
+        <p id="count" class="sr-only" aria-live="polite"></p>
+        <ul id="grid" class="grid grid-cols-2 md:grid-cols-3 gap-3 md:gap-5 mt-8"></ul>
+      </div>
+    </section>
+
+    <!-- How ordering works -->
+    <section id="how" class="max-w-5xl mx-auto px-5 py-14">
+      <h2 class="font-display text-4xl md:text-5xl text-center">How ordering works</h2>
+      <ol class="grid md:grid-cols-3 gap-4 mt-8 text-lg font-bold">
+        <li class="bg-pink-200 rounded-2xl p-6">
+          <span class="grid place-items-center w-12 h-12 rounded-full bg-candy font-display text-2xl mb-4">1</span>
+          Tap any item to send your size/order straight to WhatsApp.
+        </li>
+        <li class="bg-sky-200 rounded-2xl p-6">
+          <span class="grid place-items-center w-12 h-12 rounded-full bg-sky2 font-display text-2xl mb-4">2</span>
+          Confirm stock &amp; delivery (Soweto pickup or PAXI/courier nationwide).
+        </li>
+        <li class="bg-yellow-200 rounded-2xl p-6">
+          <span class="grid place-items-center w-12 h-12 rounded-full bg-sun font-display text-2xl mb-4">3</span>
+          Pay &amp; rock your drip or enjoy your sweets.
+        </li>
+      </ol>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="bg-blush px-5 py-14">
+      <div class="max-w-5xl mx-auto">
+        <h2 class="font-display text-4xl md:text-5xl text-center">Visit the store</h2>
+        <div class="grid md:grid-cols-2 gap-4 mt-8">
+          <div class="bg-white rounded-2xl p-6 shadow-sm space-y-6">
+            <div>
+              <h3 class="font-black text-xl">Address</h3>
+              <address class="not-italic">1812 Shikundi Street, Chiawelo Ext 2, Soweto, 1818</address>
+            </div>
+            <div>
+              <h3 class="font-black text-xl">Hours</h3>
+              <p>Mon, Wed–Sat: 09:00 – 18:00<br>Tue: 09:00 – 17:00<br>Sun: 12:00 – 16:00</p>
+            </div>
+            <div>
+              <h3 class="font-black text-xl mb-2">WhatsApp order lines</h3>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://wa.me/27694502594" target="_blank" rel="noopener" class="bg-mint font-black rounded-full px-5 py-3">069 450 2594</a>
+                <a href="https://wa.me/27678158216" target="_blank" rel="noopener" class="bg-mint font-black rounded-full px-5 py-3">067 815 8216</a>
+              </div>
+            </div>
+            <div>
+              <h3 class="font-black text-xl mb-2">Instagram</h3>
+              <div class="flex flex-wrap gap-2">
+                <a href="https://www.instagram.com/kwacandydiba_wear/" target="_blank" rel="noopener" class="bg-pink-200 font-black rounded-full px-5 py-3">@kwacandydiba_wear</a>
+                <a href="https://www.instagram.com/kwa_candy_diba/" target="_blank" rel="noopener" class="bg-sky-200 font-black rounded-full px-5 py-3">@kwa_candy_diba</a>
+              </div>
+            </div>
+          </div>
+          <iframe title="Map showing Kwa Candy Diba" src="https://www.google.com/maps?q=1812+Shikundi+Street%2C+Chiawelo%2C+Soweto&output=embed" class="w-full h-80 md:h-full min-h-[20rem] rounded-2xl" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-ink text-white text-center px-5 py-8">
+    <p class="font-display text-2xl">Kwa Candy Diba</p>
+    <p class="text-sm mt-2">© <span id="year">2026</span> Kwa Candy Diba. All rights reserved.</p>
+  </footer>
+
+  <script>
+    // Edit products here: [category, name, price, emoji, needsSize]
+    const products = [
+      ['wear', 'KCD Packable Hat', 150, '👒'],
+      ['wear', 'KCD Signature Cap', 200, '🧢'],
+      ['wear', 'KCD Graphic T-Shirt', 250, '👕', true],
+      ['wear', 'KCD Premium Tee', 300, '👕', true],
+      ['wear', 'KCD Knit Beanie', 250, '❄️'],
+      ['wear', 'KCD Street Pants', 300, '👖', true],
+      ['wear', 'KCD Heavyweight Hoodie', 400, '🔥', true],
+      ['wear', 'KCD Summer Shorts', 500, '🩳', true],
+      ['wear', 'KCD Baseball Jacket', 750, '⚾', true],
+      ['matric', 'Custom School / Matric Jackets', null, '🎓'],
+      ['candy', 'KCD Candy Stick', 10, '🍭'],
+      ['candy', 'KCD Small Pack', 25, '🍬'],
+      ['candy', 'KCD Medium Pack', 40, '🍬'],
+      ['candy', 'KCD Mixed Party Pack', 80, '🎉']
+    ];
+    const categories = {
+      wear:   { label: 'KCD Wear', tag: 'bg-sky2', tile: 'bg-sky-100' },
+      matric: { label: 'Matric Jackets', tag: 'bg-sun', tile: 'bg-yellow-100' },
+      candy:  { label: 'KCD Candies', tag: 'bg-candy', tile: 'bg-pink-100' }
+    };
+    const wa = text => 'https://wa.me/27694502594?text=' + encodeURIComponent(text);
+
+    const grid = document.getElementById('grid');
+    grid.innerHTML = products.map(([cat, name, price, emoji, needsSize]) => {
+      const c = categories[cat];
+      const matric = cat === 'matric';
+      const link = matric
+        ? wa('Hi KCD, I would like a quote for Custom Matric Jackets')
+        : wa(`Hi Kwa Candy Diba, I want to order the ${name} (R${price}).${needsSize ? ' My size: ' : ''}`);
+      return `
+      <li data-cat="${cat}" class="flex flex-col bg-white rounded-2xl shadow-sm p-3 md:p-4 ${matric ? 'col-span-2 md:col-span-3 border-4 border-sun' : ''}">
+        <div class="${c.tile} rounded-xl h-28 md:h-40 grid place-items-center text-6xl" aria-hidden="true">${emoji}</div>
+        <span class="${c.tag} self-start text-xs font-black rounded-full px-3 py-1 mt-3">${c.label}</span>
+        <h3 class="font-black text-base md:text-lg leading-tight mt-2">${name}</h3>
+        ${matric ? `
+        <p class="mt-2">Kit out your whole grade or team.</p>
+        <ul class="flex flex-wrap gap-2 mt-3 text-sm font-black">
+          <li class="bg-yellow-100 rounded-full px-3 py-1">Bulk school orders</li>
+          <li class="bg-pink-100 rounded-full px-3 py-1">Custom embroidery</li>
+          <li class="bg-sky-100 rounded-full px-3 py-1">Your school colours</li>
+        </ul>` : ''}
+        <p class="font-display ${matric ? 'text-xl' : 'text-3xl'} mt-2 mb-3">${matric ? 'Quote on WhatsApp' : 'R' + price}</p>
+        <a href="${link}" target="_blank" rel="noopener" aria-label="Order ${name} on WhatsApp" class="mt-auto block text-center bg-mint text-ink text-sm md:text-base font-black rounded-full px-2 py-3">Order on WhatsApp</a>
+      </li>`;
+    }).join('');
+
+    const tabs = document.getElementById('tabs');
+    tabs.innerHTML = [['all', 'All'], ...Object.entries(categories).map(([key, c]) => [key, c.label])]
+      .map(([key, label]) => `<button type="button" data-filter="${key}" class="rounded-full border-2 border-ink font-black px-5 py-3">${label}</button>`)
+      .join('');
+
+    function filter(key) {
+      let shown = 0;
+      grid.querySelectorAll('li[data-cat]').forEach(card => {
+        const show = key === 'all' || card.dataset.cat === key;
+        card.classList.toggle('hidden', !show);
+        if (show) shown++;
+      });
+      tabs.querySelectorAll('button').forEach(b => {
+        const active = b.dataset.filter === key;
+        b.setAttribute('aria-pressed', active);
+        b.classList.toggle('bg-ink', active);
+        b.classList.toggle('text-white', active);
+        b.classList.toggle('bg-white', !active);
+      });
+      document.getElementById('count').textContent = `${shown} products shown`;
+    }
+    tabs.addEventListener('click', e => {
+      const b = e.target.closest('button');
+      if (b) filter(b.dataset.filter);
+    });
+    filter('all');
+
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
